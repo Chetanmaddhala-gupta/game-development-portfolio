@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "AI-assisted Unreal C++ gameplay portfolio sample.",
+  "Modules": [
+    {
+      "Name": "SentinelArena",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
